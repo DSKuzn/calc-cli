@@ -1,0 +1,40 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Python-кэш
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Артефакты сборки
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Тесты и покрытие
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Линтеры и тайп-чекеры
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+
+# Локальные настройки IDE
+.vscode/
+.idea/
+*.swp
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Локальные файлы проекта
+tasks.json
+*.log
